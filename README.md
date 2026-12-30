@@ -48,7 +48,7 @@ render   PixiJS world       ui       React over the canvas
 - **One lighting model.** The world is drawn small, coloured through lookup tables for each time of day, lit by a map of the fires and windows, and scaled up by a whole number. A test reads the screenshot and fails if a single pixel leaves the grid.
 - **Balance as a test.** Bots with three play styles play 60 days over 12 seeds, and the build fails when the pace leaves the design corridor.
 - **Gates on every change:** about 4,600 unit tests, browser tests on 3 phone sizes, screenshot comparison, a budget for the start bundle, a strict content security policy and a secret scan.
-- **Written decisions:** a full specification and 31 architecture decision records. Work is done with a team of AI agents (architect, developer, reviewers, QA) under those rules.
+- **Written decisions:** a full specification and 32 architecture decision records. Work is done with a team of AI agents (architect, developer, reviewers, QA) under those rules.
 
 ## Code samples
 
