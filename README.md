@@ -1,4 +1,4 @@
-# Cossack Kin: Idle Village · Козацький хутір
+# Cossack Kin: Idle Village
 
 [Українською](README.uk.md)
 
